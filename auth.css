@@ -1,0 +1,107 @@
+/* Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body and background */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to right, #8d9fa5, #9ba3a8);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Auth Card */
+.auth-container {
+  background: #ffffff;
+  padding: 3rem 2.5rem;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+/* Heading */
+.auth-container h1 {
+  margin-bottom: 2rem;
+  color: #92a1ab;
+  font-size: 2rem;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+form label {
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #555;
+}
+
+form input[type="text"],
+form input[type="password"] {
+  padding: 0.75rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+form input[type="text"]:focus,
+form input[type="password"]:focus {
+  border-color: #8095a4;
+  outline: none;
+}
+
+/* Submit Button */
+.button {
+  background-color: #8ba5b6;
+  color: #ffffff;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 1rem;
+}
+
+.button:hover {
+  background-color: #5a6c77;
+}
+
+/* Navigation link below form */
+.auth-nav {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.auth-nav a {
+  color: #607888;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.auth-nav a:hover {
+  text-decoration: underline;
+}
+
+/* Error message */
+.error-message {
+  background: #ffe0e0;
+  color: #cc0000;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}

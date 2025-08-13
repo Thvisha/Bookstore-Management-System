@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Books – Bookstore{% endblock %}
+{% block content %}
+
+  {% if books %}
+    <table>
+     <thead>
+  <tr>
+    <th>SI NO</th>
+    <th>Title</th>
+    <th>Author</th>
+    <th>Price</th>
+    <th>Quantity</th> 
+    <th>Actions</th>
+  </tr>
+</thead>
+      <tbody>
+        {% for book in books %}
+          <tr>
+            <td>{{ loop.index }}</td> <!-- THIS is the fix! -->
+            <td>{{ book.title }}</td>
+            <td>{{ book.author }}</td>
+            <td>₹{{ "%.2f"|format(book.price) }}</td>
+            <td>{{ book.quantity }}</td>
+            <td>
+              <a class="button" href="{{ url_for('update_book', id=book.id) }}">Edit</a>
+              <a class="button danger" href="{{ url_for('delete_book', id=book.id) }}"
+                 onclick="return confirm('Really delete?');">
+                Delete
+              </a>
+            </td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  {% else %}
+    <center><p>No books found. <br><a class="button secondary" href="{{ url_for('add_book') }}">Add one now</a></p></center>
+  {% endif %}
+
+{% endblock %}

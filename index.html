@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Home | Bookstore{% endblock %}
+
+{% block content %}
+  <div class="hero-section">
+    <img src="{{ url_for('static', filename='images/bookstore image.jpg') }}" alt="Bookstore" class="hero-image">
+    <div class="welcome-text">
+      <h2>Welcome to My Bookstore 📚</h2>
+      <p>Manage your collection with ease and charm.</p>
+    </div>
+  </div>
+{% endblock %}
